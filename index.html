@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Meta Tags para Miniatura Personalizada -->
+    <meta property="og:title" content="Chá de Lingerie da Joyce 💕" />
+    <meta property="og:description" content="Você está convidada! 08 de Novembro às 17h • Rua Rio Doce, 411 - Novo Riacho, Contagem" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://raw.githubusercontent.com/vitrine-show/cha-lingerie-joyce/main/preview.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chá de Lingerie da Joyce 💕" />
+    <meta name="twitter:description" content="Você está convidada! 08 de Novembro às 17h" />
+    <meta name="twitter:image" content="https://raw.githubusercontent.com/vitrine-show/cha-lingerie-joyce/main/preview.png" />
+    
+    <title>Chá de Lingerie da Joyce 💕</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💕</text></svg>">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: #000000;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .lingerie-float {
+            position: absolute;
+            font-size: 30px;
+            opacity: 0.15;
+            animation: floatSlow 15s infinite ease-in-out;
+        }
+
+        @keyframes floatSlow {
+            0%, 100% { 
+                transform: translateY(0) translateX(0);
+            }
+            50% { 
+                transform: translateY(-30px) translateX(10px);
+            }
+        }
+
+        .container {
+            background: #000000;
+            border: 3px solid #ff1493;
+            border-radius: 30px;
+            padding: 50px 40px;
+            max-width: 550px;
+            width: 100%;
+            box-shadow: 
+                0 0 40px rgba(255, 20, 147, 0.5),
+                0 0 80px rgba(255, 20, 147, 0.3),
+                inset 0 0 50px rgba(255, 20, 147, 0.1);
+            position: relative;
+            animation: fadeIn 1s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .title {
+            font-family: 'Playfair Display', serif;
+            color: #ff1493;
+            font-size: 42px;
+            font-weight: 900;
+            text-align: center;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 20, 147, 0.6);
+        }
+
+        .name-highlight {
+            font-family: 'Great Vibes', cursive;
+            font-size: 56px;
+            color: #ff69b4;
+            text-align: center;
+            margin: 20px 0 30px 0;
+            text-shadow: 
+                0 0 30px rgba(255, 105, 180, 0.8),
+                0 0 50px rgba(255, 105, 180, 0.5);
+            animation: glow 3s ease-in-out infinite;
+        }
+
+        @keyframes glow {
+            0%, 100% { 
+                text-shadow: 
+                    0 0 30px rgba(255, 105, 180, 0.8),
+                    0 0 50px rgba(255, 105, 180, 0.5);
+            }
+            50% { 
+                text-shadow: 
+                    0 0 40px rgba(255, 105, 180, 1),
+                    0 0 70px rgba(255, 105, 180, 0.7),
+                    0 0 100px rgba(255, 105, 180, 0.4);
+            }
+        }
+
+        .lingerie-icons {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin: 35px 0;
+        }
+
+        .icon {
+            font-size: 45px;
+            animation: simpleFloat 3s infinite ease-in-out;
+            filter: drop-shadow(0 5px 15px rgba(255, 105, 180, 0.6));
+        }
+
+        .icon:nth-child(1) { animation-delay: 0s; }
+        .icon:nth-child(2) { animation-delay: 0.5s; }
+        .icon:nth-child(3) { animation-delay: 1s; }
+        .icon:nth-child(4) { animation-delay: 1.5s; }
+
+        @keyframes simpleFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .info {
+            background: rgba(255, 20, 147, 0.1);
+            border: 2px solid #ff1493;
+            padding: 35px;
+            border-radius: 20px;
+            margin: 30px 0;
+            box-shadow: 
+                0 0 30px rgba(255, 20, 147, 0.3),
+                inset 0 0 30px rgba(255, 20, 147, 0.1);
+        }
+
+        .info-item {
+            margin: 25px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+        }
+
+        .emoji-icon {
+            font-size: 28px;
+            filter: drop-shadow(0 2px 5px rgba(255, 105, 180, 0.5));
+        }
+
+        .info-content {
+            flex: 1;
+        }
+
+        .info-content strong {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: #ff69b4;
+            display: block;
+            margin-bottom: 8px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px rgba(255, 105, 180, 0.5);
+        }
+
+        .info-text {
+            font-size: 17px;
+            color: #ffffff;
+            line-height: 1.6;
+            font-weight: 400;
+        }
+
+        .map-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            padding: 20px;
+            background: #ff1493;
+            color: #000000;
+            text-decoration: none;
+            border-radius: 15px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 30px;
+            transition: all 0.3s ease;
+            border: none;
+            box-shadow: 
+                0 5px 20px rgba(255, 20, 147, 0.6),
+                0 0 40px rgba(255, 20, 147, 0.4);
+        }
+
+        .map-button:hover {
+            background: #ff69b4;
+            transform: translateY(-3px);
+            box-shadow: 
+                0 8px 30px rgba(255, 20, 147, 0.8),
+                0 0 60px rgba(255, 20, 147, 0.6);
+        }
+
+        .map-button:active {
+            transform: translateY(0);
+        }
+
+        .map-icon {
+            font-size: 24px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-family: 'Montserrat', sans-serif;
+            color: #ff69b4;
+            font-size: 18px;
+            font-weight: 600;
+            line-height: 1.8;
+            text-shadow: 0 0 15px rgba(255, 105, 180, 0.5);
+        }
+
+        .heart-particle {
+            position: absolute;
+            color: #ff1493;
+            font-size: 20px;
+            opacity: 0;
+            animation: heartFloat 10s infinite ease-in-out;
+        }
+
+        @keyframes heartFloat {
+            0%, 100% { 
+                opacity: 0;
+                transform: translateY(100vh);
+            }
+            10% { opacity: 0.3; }
+            50% { 
+                opacity: 0.4;
+                transform: translateY(-10vh);
+            }
+            90% { opacity: 0.2; }
+            100% { 
+                opacity: 0;
+                transform: translateY(-110vh);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .title { font-size: 32px; }
+            .name-highlight { font-size: 42px; }
+            .container { padding: 40px 30px; }
+            .icon { font-size: 38px; }
+            .map-button { font-size: 16px; padding: 18px; }
+            .info { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+    <script>
+        const lingerieItems = ['👙', '🎀', '💋', '👙', '🎀', '💋', '👗', '🩱'];
+        for(let i = 0; i < 15; i++) {
+            let item = document.createElement('div');
+            item.className = 'lingerie-float';
+            item.innerHTML = lingerieItems[Math.floor(Math.random() * lingerieItems.length)];
+            item.style.left = Math.random() * 100 + '%';
+            item.style.top = Math.random() * 100 + '%';
+            item.style.animationDelay = Math.random() * 10 + 's';
+            item.style.fontSize = (Math.random() * 30 + 25) + 'px';
+            document.body.appendChild(item);
+        }
+
+        for(let i = 0; i < 8; i++) {
+            let heart = document.createElement('div');
+            heart.className = 'heart-particle';
+            heart.innerHTML = '💕';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 10 + 's';
+            document.body.appendChild(heart);
+        }
+    </script>
+
+    <div class="container">
+        <h1 class="title">Chá de Lingerie</h1>
+        
+        <div class="name-highlight">Joyce</div>
+
+        <div class="lingerie-icons">
+            <span class="icon">👙</span>
+            <span class="icon">💋</span>
+            <span class="icon">🎀</span>
+            <span class="icon">👗</span>
+        </div>
+
+        <div class="info">
+            <div class="info-item">
+                <span class="emoji-icon">📅</span>
+                <div class="info-content">
+                    <strong>Data</strong>
+                    <div class="info-text">08 de Novembro de 2025</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="emoji-icon">⏰</span>
+                <div class="info-content">
+                    <strong>Horário</strong>
+                    <div class="info-text">17:00 horas</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <span class="emoji-icon">📍</span>
+                <div class="info-content">
+                    <strong>Local</strong>
+                    <div class="info-text">
+                        Rua Rio Doce, 411<br>
+                        Novo Riacho - Contagem
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Rua+Rio+Doce+411+Novo+Riacho+Contagem" 
+           target="_blank" 
+           class="map-button">
+           <span class="map-icon">📍</span>
+           <span>Ver no Mapa</span>
+        </a>
+
+        <p class="footer">
+            ✨ Sua presença é essencial! ✨<br>
+            Não falte! 💕
+        </p>
+    </div>
+
+</body>
+</html>
